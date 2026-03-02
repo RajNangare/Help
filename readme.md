@@ -6,7 +6,7 @@
 git clone git@github.com:rajnangare/Help.git
 
 ## Author 
-Raj Jagannath Nangare '\n'
-MTech Information Security '\n' 
-NIT Allahabad 2027 '\n'
+Raj Jagannath Nangare <br>
+MTech Information Security <br> 
+NIT Allahabad 2027 <br> 
  
